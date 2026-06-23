@@ -1,0 +1,5 @@
+D423
+Defect: ABS Sensor Fault
+Root Cause: Manufacturing variation.
+Corrective Action: Inspect, repair, verify.
+Escalation: Notify supervisor if recurring.

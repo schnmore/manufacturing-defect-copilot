@@ -1,0 +1,5 @@
+D422
+Defect: Cab Door Alignment
+Root Cause: Manufacturing variation.
+Corrective Action: Inspect, repair, verify.
+Escalation: Notify supervisor if recurring.

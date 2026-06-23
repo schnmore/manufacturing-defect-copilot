@@ -1,0 +1,1 @@
+Defect D-309: Harness mismatch. Root cause: wrong variant selected. Escalation: component audit.

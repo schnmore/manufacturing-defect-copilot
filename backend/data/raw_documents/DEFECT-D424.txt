@@ -1,0 +1,5 @@
+D424
+Defect: Fuel Tank Bracket Crack
+Root Cause: Manufacturing variation.
+Corrective Action: Inspect, repair, verify.
+Escalation: Notify supervisor if recurring.

@@ -1,0 +1,5 @@
+D421
+Defect: Air Compressor Leak
+Root Cause: Manufacturing variation.
+Corrective Action: Inspect, repair, verify.
+Escalation: Notify supervisor if recurring.
